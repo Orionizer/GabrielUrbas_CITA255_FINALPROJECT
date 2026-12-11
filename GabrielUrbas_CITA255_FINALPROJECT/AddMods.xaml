@@ -1,0 +1,30 @@
+<ContentPage x:Class="GabrielUrbas_CITA255_FINALPROJECT.AddMods"
+             Title="AddMods">
+    <VerticalStackLayout Padding="30" Spacing="20">
+        <Border Stroke="Gray" StrokeThickness="1">
+            <CollectionView x:Name="ModpackModList" SelectionMode="Single" SelectionChanged="OnModpackSelected">
+                <CollectionView.EmptyView>
+                    <Label Text="No Mods yet" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </CollectionView.EmptyView>
+            </CollectionView>
+        </Border>
+
+        <Border Stroke="Gray" StrokeThickness="1">
+            <CollectionView x:Name="ModList" SelectionMode="Single" SelectionChanged="OnModSelected" ItemsSource="{Binding Mods}}">
+                <CollectionView.ItemTemplate>
+                    <DataTemplate>
+                        <HorizontalStackLayout>
+                            <Label Text="{Binding Name}" FontSize="16" Padding="12,10" />
+                            <Label Text="{Binding Dependencies}" FontSize="16" Padding="12,10" />
+                        </HorizontalStackLayout>
+                    </DataTemplate>
+                </CollectionView.ItemTemplate>
+            </CollectionView>
+        </Border>
+
+        <HorizontalStackLayout Padding="20" Spacing="10">
+            <Button Text="Add/Remove mod" Clicked="OnAddRemoveClicked"/>
+            <Button Text="Save modpack" Clicked="OnSaveClicked"/>
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

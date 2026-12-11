@@ -1,0 +1,20 @@
+﻿<ContentPage x:Class="GabrielUrbas_CITA255_FINALPROJECT.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Label
+                Text="Welcome to the Modpack Creator!"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+            <Label
+                Text="Please choose an option"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center" />
+            <Button Text="Create a Modpack" Clicked="OnCreatePackClicked"/>
+            <Button Text="View a Modpack" Clicked="OnViewPackClicked"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>

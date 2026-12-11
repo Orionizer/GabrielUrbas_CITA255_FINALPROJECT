@@ -1,0 +1,8 @@
+﻿<maui:MauiWinUIApplication
+    x:Class="GabrielUrbas_CITA255_FINALPROJECT.WinUI.App"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+    xmlns:maui="using:Microsoft.Maui"
+    xmlns:local="using:GabrielUrbas_CITA255_FINALPROJECT.WinUI">
+
+</maui:MauiWinUIApplication>

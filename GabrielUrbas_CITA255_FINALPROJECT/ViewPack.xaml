@@ -1,0 +1,16 @@
+<ContentPage x:Class="GabrielUrbas_CITA255_FINALPROJECT.ViewPage"
+             Title="ViewPack">
+    <VerticalStackLayout>
+        <Border Stroke="Gray" StrokeThickness="1">
+            <CollectionView x:Name="ModpackList" SelectionMode="Single" SelectionChanged="OnModpackSelected">
+                <CollectionView.EmptyView>
+                    <Label Text="No Modpacks yet" HorizontalTextAlignment="Center" VerticalTextAlignment="Center"/>
+                </CollectionView.EmptyView>
+            </CollectionView>
+        </Border>
+        <HorizontalStackLayout>
+            <Button Text="Add mods" Clicked="OnAddModsClicked"/>
+            <Button Text="Delete modpack" Clicked="OnDeleteClicked"/>
+        </HorizontalStackLayout>
+    </VerticalStackLayout>
+</ContentPage>

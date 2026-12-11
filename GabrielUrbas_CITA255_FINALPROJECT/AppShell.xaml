@@ -1,0 +1,14 @@
+<Shell
+    x:Class="GabrielUrbas_CITA255_FINALPROJECT.AppShell"
+    xmlns:local="clr-namespace:GabrielUrbas_CITA255_FINALPROJECT"
+    Title="GabrielUrbas_CITA255_FINALPROJECT">
+    
+    <ShellContent
+        Title="Home"
+        ContentTemplate="{DataTemplate local:MainPage}"
+        Route="MainPage" />
+    
+    
+
+
+</Shell>
