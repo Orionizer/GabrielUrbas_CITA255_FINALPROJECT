@@ -16,7 +16,7 @@
         </Border>
 
         <HorizontalStackLayout Padding="20" Spacing="10">
-            <Button Text="Save modpack and add mods" Clicked="OnSaveAddClicked"/>
+            <Button x:Name="SaveAddButton" Text="Save modpack and add mods" Clicked="OnSaveAddClicked"/>
         </HorizontalStackLayout>
          </VerticalStackLayout>
     </ScrollView>
